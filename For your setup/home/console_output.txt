@@ -1,0 +1,11 @@
+102808    /home/lcapelli/quota_lab/project_alpha/raw/chunk_05.dat
+102808    /home/lcapelli/quota_lab/project_alpha/raw/chunk_01.dat
+102808    /home/lcapelli/quota_lab/project_alpha/logs/chunk_08.dat
+102808    /home/lcapelli/quota_lab/project_alpha/logs/chunk_04.dat
+102808    /home/lcapelli/quota_lab/old_backups/chunk_07.dat
+102808    /home/lcapelli/quota_lab/old_backups/chunk_03.dat
+102808    /home/lcapelli/quota_lab/.cache/pip/http/chunk_06.dat
+102808    /home/lcapelli/quota_lab/.cache/pip/http/chunk_02.dat
+101912    /home/lcapelli/quota_lab/.cache/pip/http/chunk_10.dat
+15684     /home/lcapelli/.debug/some_file.txt
+2448      /home/lcapelli/.debug/usr/lib64/libstdc++.so.6.0.34/ba9236f...
