@@ -1,0 +1,1 @@
+find ~ -type f -exec du -a {} + | sort -nr | head -15
